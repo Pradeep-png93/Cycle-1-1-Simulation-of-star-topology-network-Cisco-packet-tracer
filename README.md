@@ -44,7 +44,7 @@ To simulate a network with topology using Cisco Packet Tracer and verify connect
 
 ## 🗺️ NETWORK DIAGRAM
 ---
-<img width="1917" height="1078" alt="Screenshot 2026-10-15 184643" src="https://github.com/user-attachments/assets/4d8c90b1-13d5-4df9-9f8f-026de016b00a" />
+<img width="1647" height="872" alt="image" src="https://github.com/user-attachments/assets/0367dae4-2419-46c4-8d2f-0cb046fb30b2" />
 
 
 
