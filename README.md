@@ -1,5 +1,7 @@
 # Cycle-1-----1-Simulation-of-star-topology-network
 # 🖧 Network Simulation using Cisco Packet Tracer
+## Name: Pradeep N
+## Reg No: 212223060201
 
 ## 🎯 AIM
 To simulate a network with topology using Cisco Packet Tracer and verify connectivity between computers using ICMP.
